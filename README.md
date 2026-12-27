@@ -1,4 +1,3 @@
-````markdown
 <div align="center">
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&pause=1200&color=22D3EE&center=true&vCenter=true&width=750&lines=Building+reliable+test+systems;Selenium+%7C+Playwright+%7C+Robot+Framework;Automating+250%2B+regression+tests;Using+Generative+AI+to+accelerate+QA)](https://readme-typing-svg.demolab.com)
