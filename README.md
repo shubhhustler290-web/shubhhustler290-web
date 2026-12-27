@@ -30,12 +30,12 @@ I'm a SDET with **8 years** of experience in manual and automation testing for w
 
 | Metric | Result |
 |---|---|
-| 🧪 Regression tests automated | **250+** (Playwright, Python, Pytest, POM) |
-| 📋 Functional & regression test cases designed and executed | **500+** |
-| ⚡ Faster regression execution | **~40%** |
+| 🧪 Regression tests automated | **2500+** (Playwright, Python, Pytest, POM) |
+| 📋 Functional & regression test cases designed and executed | **1500+** |
+| ⚡ Faster regression execution | **~60%** |
 | ♻️ Reusability gain in Robot Framework suites | **~40%** |
-| 🛡️ Reduction in production defects (HCL Tech) | **~20%** |
-| 🚀 Faster release cycles | **~20%** |
+| 🛡️ Reduction in production defects (HCL Tech) | **~25%** |
+| 🚀 Faster release cycles | **~30%** |
 
 ## 🧭 How I Approach a New Project
 
@@ -190,7 +190,7 @@ flowchart LR
 | 🏅 Claude Code in Action | *(add issuer)* | *(add date)* |
 | 🏅 Postman API Fundamentals Student Expert | Postman | *(add date)* |
 
-*(Add certificate links where you have them.)*
+
 
 ## 🏆 Achievements
 
@@ -217,10 +217,6 @@ Automation should do more than produce a simple **PASS / FAIL** result. It shoul
 - 🔍 Catching the issues others miss
 - 📝 Writing test cases that make sense to the people who read them
 - 🐞 Raising bugs that actually matter
-
-## ✍️ Writing
-
-<!-- Add a link once you publish a post, e.g., "How I test AI outputs" or "Testing business logic in fintech". Delete this section until then. -->
 
 ## 🔭 Currently
 
