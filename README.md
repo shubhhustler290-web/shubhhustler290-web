@@ -1,3 +1,4 @@
+````markdown
 <div align="center">
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&pause=1200&color=22D3EE&center=true&vCenter=true&width=750&lines=Building+reliable+test+systems;Selenium+%7C+Playwright+%7C+Robot+Framework;Automating+250%2B+regression+tests;Using+Generative+AI+to+accelerate+QA)](https://readme-typing-svg.demolab.com)
@@ -14,7 +15,7 @@
 
 ---
 
-I'm a SDET with **** 8 years**** of experience in manual and automation testing for web and API-driven applications. I focus on solid test design, automation frameworks, and CI/CD integration, and I'm increasingly applying Generative AI to speed up test design, test data, and defect analysis.
+I'm a SDET with **8 years** of experience in manual and automation testing for web and API-driven applications. I focus on solid test design, automation frameworks, and CI/CD integration, and I'm increasingly applying Generative AI to speed up test design, test data, and defect analysis.
 
 ## 👨‍💻 About Me
 
@@ -62,6 +63,24 @@ I'm a SDET with **** 8 years**** of experience in manual and automation testing 
   <a href="https://claude.ai/code"><img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code"/></a>
 </p>
 
+## 🧭 How I Approach a New Project
+
+Coding tells me **how** to test. Domain knowledge tells me **what** to test.
+
+My first step on a new project isn't opening the IDE. It's talking to the product manager and asking:
+
+- 👤 **Who is the user?**
+- 🎯 **What problem are we solving for them?**
+- 💰 **Which business rules carry the most risk?** (for example, how interest is calculated in a fintech app, or how patient data must be handled in a healthcare system)
+
+I'd rather understand the business logic well enough to know what matters, then automate it, than automate quickly without knowing what the product is for.
+
+## 🧠 Critical Thinking First
+
+- 🔍 Good testing depends on asking the right question before writing the script
+- 🤖 When using AI, critical thinking matters most: check its output instead of trusting it
+- ❤️ AI can process information, but human judgment decides what matters to users and what is acceptable risk
+
 ## 🔭 Featured Projects
 
 <!-- Replace with 2-3 real projects. Keep the same structure. Delete the example if you have no public repos. -->
@@ -104,6 +123,14 @@ flowchart LR
 - 🔧 **Maintenance:** Using AI tools to update regression suites when requirements change
 - 💻 **AI coding:** Using Claude Code for test automation code generation and refactoring
 
+### 🧪 Testing AI Systems
+
+Testing AI output is different from testing deterministic software. I focus on:
+
+- 📐 **Probabilistic validation:** Checking ranges and patterns instead of one exact expected output
+- 🧭 **Context-based correctness:** Judging whether a response is right for the user's situation
+- 🧨 **Edge-case prompts:** Probing how AI systems behave, and misbehave, under unusual input
+
 <!-- OPTIONAL: Keep only if you have done this work. Otherwise delete this block.
 ### 🔗 AI Agent Testing & MCP Integrations
 - Testing and validating AI agent APIs and workflows
@@ -128,6 +155,14 @@ Automation should do more than produce a simple **PASS / FAIL** result. It shoul
 - ✅ Can we confidently release?
 
 **Test Automation → Quality Engineering → Quality Intelligence → Release Confidence**
+
+## 👀 What QA Means to Me
+
+- 🧑‍🤝‍🧑 Understanding how a product actually behaves for real users
+- 🧠 Thinking like a real user, not just the spec
+- 🔍 Catching the issues others miss
+- 📝 Writing test cases that make sense to the people who read them
+- 🐞 Raising bugs that actually matter
 
 ## 💡 Where I'm Headed with AI-Powered Quality Engineering
 
@@ -168,11 +203,11 @@ I believe the next step in testing combines automation frameworks, AI assistance
 - 🎯 Test Lead
 - 🎯 Quality Engineering roles involving AI-assisted testing
 
-Feel free to connect if you'd like to discuss test automation strategy, CI/CD quality gates, or AI in QA.
+Feel free to connect if you'd like to discuss test automation strategy, CI/CD quality gates, domain-driven testing, or AI in QA.
 
 ## 💬 Ask Me About
 
-Selenium WebDriver · Playwright · Robot Framework · Pytest · Python · Postman · API Testing · Jenkins · Test Automation · Regression Testing · AI-Assisted QA · Claude Code · Jira
+Selenium WebDriver · Playwright · Robot Framework · Pytest · Python · Postman · API Testing · Jenkins · Test Automation · Regression Testing · Business Logic Testing · AI-Assisted QA · Claude Code · Jira
 
 ## 📫 Let's Connect
 
@@ -189,10 +224,11 @@ Selenium WebDriver · Playwright · Robot Framework · Pytest · Python · Postm
 
 <br/>
 
-`#QualityEngineering` `#TestAutomation` `#SDET` `#Selenium` `#Playwright` `#RobotFramework` `#Python` `#AITesting` `#GenerativeAI` `#ClaudeCode`
+`#QualityEngineering` `#TestAutomation` `#SDET` `#Selenium` `#Playwright` `#RobotFramework` `#Python` `#AITesting` `#GenerativeAI` `#ClaudeCode` `#DomainKnowledge` `#CriticalThinking`
 
 <br/>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=shubhhustler290-web&label=Profile%20views&color=22D3EE&style=flat)
 
 </div>
+````
