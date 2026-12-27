@@ -28,10 +28,10 @@ I'm a SDET with **8 years** of experience in manual and automation testing for w
 
 | Metric | Result |
 |---|---|
-| 🧪 Regression tests automated | **250+** |
-| 📋 Functional & regression test cases designed and executed | **500+** |
-| ⚡ Faster regression execution | **~40%** |
-| ♻️ Reusability gain in Robot Framework suites | **~40%** |
+| 🧪 Regression tests automated | **2500+** |
+| 📋 Functional & regression test cases designed and executed | **1500+** |
+| ⚡ Faster regression execution | **~60%** |
+| ♻️ Reusability gain in Robot Framework suites | **~50%** |
 
 ## 🧰 Technical Skills & Expertise
 
@@ -140,7 +140,7 @@ Testing AI output is different from testing deterministic software. I focus on:
 
 - 🏅 **Generative AI Tools**
 - 🏅 **Claude Code in Action**
-- 📚 [Current course or learning focus, if any]
+  
 
 ## 🏗️ Quality Engineering Philosophy
 
@@ -193,7 +193,7 @@ I believe the next step in testing combines automation frameworks, AI assistance
 
 - 🧪 Building AI-assisted test design and automation workflows
 - 🌱 Learning more about LLM-based testing approaches
-- 🤝 Open to new opportunities (see below)
+- 🤝 Open to new opportunities 
 
 ## 🤝 Open to Opportunities & Collaboration
 
@@ -230,4 +230,4 @@ Selenium WebDriver · Playwright · Robot Framework · Pytest · Python · Postm
 ![Profile Views](https://komarev.com/ghpvc/?username=shubhhustler290-web&label=Profile%20views&color=22D3EE&style=flat)
 
 </div>
-````
+
