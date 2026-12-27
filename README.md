@@ -65,9 +65,9 @@ My first step on a new project isn't opening the IDE. It's talking to the produc
 | ⚙️ Automation Frameworks | Robot Framework (Selenium Library, Database Library, Requests), Pytest, Pabot, Page Object Model, data-driven and keyword-driven frameworks |
 | 🔌 API Testing | Postman, REST API request and response validation, HTTP methods and status codes, Swagger |
 | 🗄️ Database Testing | MySQL queries, backend data validation |
-| 🐍 Programming | Python (scripts and custom libraries), SQL |
+| 🐍 Programming | Python (scripts and custom libraries), JAVA | Typescript |Javascript
 | 🚀 CI/CD & Version Control | Jenkins, Git, GitHub |
-| 🧭 Test Management & Process | Jira, Agile Scrum, SDLC, STLC, RTM, defect lifecycle management, UAT support |
+| 🧭 Test Management & Process | Jira,X-Ray,Confluence, Agile Scrum, SDLC, STLC, RTM, defect lifecycle management, UAT support |
 | 🧪 Testing Types | Functional, regression, smoke, sanity, end-to-end, exploratory, API, compatibility, UI |
 | 🤖 AI-Assisted QA | Generative AI tools, LLM-based test design, AI-generated test data, Claude Code |
 
