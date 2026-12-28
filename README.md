@@ -4,7 +4,7 @@
 
 # Shubham Anand
 
-**SDET · Test Automation · AI-Assisted Quality**
+**Lead Software QA Engineer · SDET · Test Automation · AI-Assisted Quality**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)](https://shubhamportfolio-chi.vercel.app)
 [![Resume](https://img.shields.io/badge/Resume-Download-22D3EE?style=for-the-badge)](https://shubhamportfolio-chi.vercel.app/resume.pdf)
@@ -15,27 +15,18 @@
 
 ---
 
-I'm a SDET with **8 years** of experience in manual and automation testing for web, API, and database-driven applications. I build Selenium, Playwright, and Robot Framework suites, connect them to CI/CD, and help teams ship defect-free releases. I'm increasingly using Generative AI to speed up test design, test data, and defect analysis.
-
-## 👨‍💻 About Me
-
-- 🧪 **Test automation:** Selenium WebDriver, Playwright with Python, Robot Framework, Pytest, Pabot
-- 🔌 **API & database testing:** Postman, REST API validation, MySQL data checks, Requests and Database libraries
-- 🚀 **CI/CD:** Automation suites integrated into Jenkins for scheduled and on-demand runs
-- 🤖 **AI-assisted QA:** Generative AI and LLM tools to draft test cases, generate test data, and summarize defects
-- 🧭 **Approach:** Automate high-risk user journeys, business rules, and backend checks first
-- 📍 **Based in:** Noida, India
+I'm a Lead Software QA Engineer with **7 years** of experience testing web, API, and database-driven applications across banking, healthcare, logistics, and e-commerce. I build Selenium, Playwright, and Robot Framework suites, connect them to Jenkins CI/CD, and focus on the business rules that carry the most risk. I'm also applying Generative AI to test design, test data, and defect analysis.
 
 ## 📈 Impact at a Glance
 
 | Metric | Result |
 |---|---|
-| 🧪 Regression tests automated | **2500+** (Playwright, Python, Pytest, POM) |
-| 📋 Functional & regression test cases designed and executed | **1500+** |
-| ⚡ Faster regression execution | **~60%** |
+| 🧪 Regression tests automated | **250+** |
+| 📋 Functional and regression test cases designed and executed | **500+** |
+| ⚡ Faster regression execution | **~40%** |
 | ♻️ Reusability gain in Robot Framework suites | **~40%** |
-| 🛡️ Reduction in production defects (HCL Tech) | **~25%** |
-| 🚀 Faster release cycles | **~30%** |
+| 🛡️ Reduction in production defects | **~20%** |
+| 🚀 Faster release cycles | **~20%** |
 
 ## 🧭 How I Approach a New Project
 
@@ -51,102 +42,137 @@ My first step on a new project isn't opening the IDE. It's talking to the produc
 
 | Domain | What I tested |
 |---|---|
-| 🏦 **Banking & Finance** | API automation for banking workflows, business-rule validation |
-| 🚚 **Logistics & Supply Chain** | Last-mile delivery workflows (Far Eye Delivery Management) |
+| 🏦 **Banking & Finance** | API automation for banking workflows and business-rule validation |
 | 🏥 **Healthcare** | Cloud platform for spa, salon, and med-spa businesses (Zenoti) |
+| 🚚 **Logistics & Supply Chain** | Last-mile delivery workflows (Far Eye Delivery Management) |
 | 🛒 **E-commerce** | Catalog, cart, checkout, payment gateways, and deal platforms (Savings.com) |
 | 🥽 **VR & AR Devices** | Augmented-device testing |
 
-## 🧰 Technical Skills & Expertise
+## 🧰 Tech Stack
 
-| Area | Tools and Practices |
-|---|---|
-| 🖥️ UI Automation | Selenium WebDriver, Playwright with Python, cross-browser testing (Chromium, Firefox, WebKit) |
-| ⚙️ Automation Frameworks | Robot Framework (Selenium Library, Database Library, Requests), Pytest, Pabot, Page Object Model, data-driven and keyword-driven frameworks |
-| 🔌 API Testing | Postman, REST API request and response validation, HTTP methods and status codes, Swagger |
-| 🗄️ Database Testing | MySQL queries, backend data validation |
-| 🐍 Programming | Python (scripts and custom libraries), JAVA | Typescript |Javascript
-| 🚀 CI/CD & Version Control | Jenkins, Git, GitHub |
-| 🧭 Test Management & Process | Jira,X-Ray,Confluence, Agile Scrum, SDLC, STLC, RTM, defect lifecycle management, UAT support |
-| 🧪 Testing Types | Functional, regression, smoke, sanity, end-to-end, exploratory, API, compatibility, UI |
-| 🤖 AI-Assisted QA | Generative AI tools, LLM-based test design, AI-generated test data, Claude Code |
+**Test Automation**
 
-<!-- Add these only if you've used them: Docker, GitHub Actions, JMeter, Allure, X-Ray, Confluence -->
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![Robot Framework](https://img.shields.io/badge/Robot%20Framework-000000?style=flat-square&logo=robotframework&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) <!-- CONFIRM -->
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) <!-- CONFIRM -->
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) <!-- CONFIRM -->
 
-## 🛠️ Languages and Tools
+**API & Database**
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white" alt="Selenium"/>
-  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright"/>
-  <img src="https://img.shields.io/badge/Robot%20Framework-000000?style=flat-square&logo=robotframework&logoColor=white" alt="Robot Framework"/>
-  <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="Pytest"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
-  <img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white" alt="Jenkins"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" alt="Jira"/>
-  <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code"/>
-</p>
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 
-## 📂 Repositories
+**CI/CD, Version Control & Process**
 
-<!-- Verify each description against the repo before publishing. Pin the first three. -->
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+![Xray](https://img.shields.io/badge/Xray-0052CC?style=flat-square) <!-- CONFIRM -->
+![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=flat-square&logo=confluence&logoColor=white) <!-- CONFIRM -->
 
-| Repository | What it is |
-|---|---|
-| [Banking-Api-Automation](https://github.com/shubhhustler290-web/Banking-Api-Automation) 🏦 | API automation for banking workflows |
-| [selenium-python-framework](https://github.com/shubhhustler290-web/selenium-python-framework) 🧪 | Selenium UI automation framework with Python |
-| [Python_Pytest_Selenium](https://github.com/shubhhustler290-web/Python_Pytest_Selenium) ✅ | Selenium tests run with Pytest |
-| [Shubham_Portfolio](https://github.com/shubhhustler290-web/Shubham_Portfolio) 🌐 | Source for my portfolio site |
-| [vibe-coding-platform](https://github.com/shubhhustler290-web/vibe-coding-platform) 🤖 | AI-assisted coding project |
-| [v0-kids-quest-play-school-dg](https://github.com/shubhhustler290-web/v0-kids-quest-play-school-dg) 🎨 | Web app built with v0 |
-| [desktop-tutorial](https://github.com/shubhhustler290-web/desktop-tutorial) 📘 | Tutorial project |
+**AI-Assisted QA**
+
+![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
+
+**Frameworks & Practices**
+
+Page Object Model · Data-driven and keyword-driven frameworks · Pabot parallel execution · Smoke, sanity, regression, E2E, exploratory, cross-browser, API, and UAT testing · Agile Scrum · SDLC and STLC · RTM and defect lifecycle management
 
 ## 🔭 Featured Projects
 
 ### 🏦 Banking API Automation
-**Automated API test suite for banking workflows**
+**API test suite for banking workflows**
 
-- 🛠️ **Stack:** Python / API test tooling *(confirm)*
 - 🎯 **Focus:** Request and response validation, business-rule checks
-- 🔗 **Repo:** [Banking-Api-Automation](https://github.com/shubhhustler290-web/Banking-Api-Automation)
+- 🛠️ **Stack:** Python, API testing <!-- CONFIRM -->
+- 🔗 **Repository:** [Banking-Api-Automation](https://github.com/shubhhustler290-web/Banking-Api-Automation)
 
 ### 🧪 Selenium Python Framework
 **Reusable UI automation framework with Pytest and Page Object Model**
 
-- 🛠️ **Stack:** Selenium WebDriver, Python, Pytest, Page Object Model
-- ⚡ **Result:** Contributes to the ~40% faster regression runs achieved at HCL Tech
-- 🔗 **Repo:** [selenium-python-framework](https://github.com/shubhhustler290-web/selenium-python-framework)
+- 🏗️ **Design:** Page Object Model with Pytest
+- 🛠️ **Stack:** Selenium WebDriver, Python, Pytest
+- ⚡ **Result:** Part of the ~40% faster regression runs at HCL Tech
+- 🔗 **Repository:** [selenium-python-framework](https://github.com/shubhhustler290-web/selenium-python-framework)
 
 ### 🤖 AI-Assisted Test Design
 **Generative AI workflows for test cases, test data, and defect summaries**
 
 - 🛠️ **Stack:** Generative AI tools, LLMs, Claude Code
-- 📊 **Result:** Improved test design efficiency and coverage
-- 🔗 **Repo:** [vibe-coding-platform](https://github.com/shubhhustler290-web/vibe-coding-platform) *(confirm this is the right repo)*
+- ⚡ **Result:** Faster test design with broader coverage of validation scenarios
+- 🔗 **Repository:** [vibe-coding-platform](https://github.com/shubhhustler290-web/vibe-coding-platform) <!-- CONFIRM this is the right repo -->
+
+**More repositories:** [Python_Pytest_Selenium](https://github.com/shubhhustler290-web/Python_Pytest_Selenium) · [Shubham_Portfolio](https://github.com/shubhhustler290-web/Shubham_Portfolio) · [v0-kids-quest-play-school-dg](https://github.com/shubhhustler290-web/v0-kids-quest-play-school-dg) · [desktop-tutorial](https://github.com/shubhhustler290-web/desktop-tutorial)
+
+## 🧭 Experience
+
+**Lead Software QA Engineer · HCL Tech, Noida** · *Dec 2021 – Present*
+- Automated 250+ regression tests with Playwright, Python, Pytest, and Page Object Model, cutting regression time by 40%
+- Built AI-driven workflows with Generative AI and LLMs to generate test cases, test data, and validation scenarios
+- Extended Robot Framework with custom Python libraries, improving automation efficiency by ~35%
+- Integrated automation suites into Jenkins CI/CD for scheduled and on-demand runs
+- Managed the defect lifecycle in Jira and supported UAT and production releases
+
+**Senior Software Testing Engineer · Qapitol QA, Bangalore** · *Mar 2021 – Dec 2021*
+- Built scalable Selenium UI automation with Python across Chromium, Firefox, and WebKit
+- Designed a Robot Framework suite using Page Object Model principles, improving reusability by ~40%
+- Enabled parallel runs with Pabot and smoke/regression tagging, making CI runs ~40% faster
+
+**Test Analyst · Wipro Limited, Bangalore** · *Nov 2018 – Feb 2021*
+- Ran functional, regression, and exploratory testing for large web and mobile applications
+- Validated e-commerce flows: catalog, cart, checkout, and payment gateways
+- Added API test cases to regression cycles to protect existing functionality
+
+## 🏆 Certifications & Achievements
+
+| Credential | Issuer | Date |
+|---|---|---|
+| 🏅 Claude Code in Action | *(add issuer)* | *(add date)* |
+| 🏅 Generative AI Tools | Physics Wallah (Microsoft collaboration) | *(add date)* |
+| 🏅 Jira Fundamentals | Atlassian University | Jul 2022 |
+| 🏅 Postman API Fundamentals Student Expert | Postman | *(add date)* |
+| 🥇 Automation Excellence Award | HCL Tech | *(add year)* |
+
+🎓 **B.Tech, Computer Science & Engineering** · Punjab Technical University · 2013 – 2017
 
 ## 🤖 AI in Quality Engineering
 
 - 🧠 **Test design:** Using LLMs to draft test cases and edge-case scenarios from user stories
 - 🗃️ **Test data:** Generating realistic data sets for regression and validation
 - 🐞 **Defect work:** Summarizing defects and drafting reproduction steps
-- 🔧 **Maintenance:** Updating regression suites with AI tools when requirements change
 - 💻 **AI coding:** Using Claude Code for automation code generation and refactoring
 
-### 🧪 Testing AI Output
+**How I evaluate AI output**
 
-- 📐 **Probabilistic validation:** Checking ranges and patterns rather than one exact expected output
+- 📐 **Probabilistic validation:** Checking ranges and patterns rather than one exact expected answer
 - 🧭 **Context-based correctness:** Judging whether a response fits the user's situation
 - 🧨 **Edge-case prompts:** Probing how AI systems behave, and misbehave, under unusual input
+- 🔍 **Hallucination checks:** Verifying generated test cases against the actual requirement before use
 
-<!-- OPTIONAL: Keep only if you have done this work.
-### 🔗 AI Agent Testing & MCP Integrations
-- Testing and validating AI agent workflows
-- Using MCP to connect AI assistants with Jira and Xray for test case and defect workflows
--->
+**Focus for 2027**
 
-## 🏗️ How I Build Quality Into Delivery
+- 🧪 **Evals over opinions:** Repeatable evaluation sets for AI systems, not one-off checks
+- 🛡️ **Agent security:** Testing what an AI agent can access, do, and be tricked into doing
+- 🗄️ **Data and SQL:** Verifying what an application actually stored, with clear data definitions
+- 🧾 **Proof over titles:** Working test suites and published write-ups over claims
+
+## 🧠 Quality Philosophy
+
+Automation should do more than produce a simple **PASS / FAIL**. It should help a team answer:
+
+- ❓ What changed?
+- 🧪 What did we test?
+- 🔍 What failed, and why?
+- 🧩 Is it a product, test, data, or environment issue?
+- ⚠️ What is the release risk?
+- ✅ Can we confidently release?
+
+**Test Automation → Quality Engineering → Quality Intelligence → Release Confidence**
 
 ```mermaid
 flowchart LR
@@ -161,55 +187,6 @@ flowchart LR
     G --> H[📊 Reports & defect summary]
 ```
 
-## 🧭 Experience
-
-**Lead Software QA Engineer · HCL Tech, Noida** · *Dec 2021 – Present*
-- Automated 250+ regression tests with Playwright, Python, Pytest, and POM, cutting regression time by 40%
-- Built AI-driven workflows with Generative AI and LLMs for test cases, test data, and validation scenarios
-- Extended Robot Framework with custom Python libraries, improving automation efficiency by ~35%
-- Integrated suites with Jenkins CI/CD for scheduled and on-demand runs
-- Managed defect lifecycle in Jira; supported UAT and production releases
-
-**Senior Software Testing Engineer · Qapitol QA, Bangalore** · *Mar 2021 – Dec 2021*
-- Built scalable Selenium UI automation with Python across Chromium, Firefox, and WebKit
-- Designed a Robot Framework suite with POM principles, improving reusability by ~40%
-- Enabled parallel runs with Pabot and smoke/regression tagging, making CI runs ~40% faster
-
-**Test Analyst · Wipro Limited, Bangalore** · *Nov 2018 – Feb 2021*
-- Ran functional, regression, and exploratory testing for large web and mobile applications
-- Validated e-commerce flows: catalog, cart, checkout, and payment gateways
-- Added API test cases to regression cycles to protect existing functionality
-
-## 🎓 Education & Certifications
-
-| Credential | Issuer | Date |
-|---|---|---|
-| 🎓 B.Tech, Computer Science & Engineering | Punjab Technical University | 2013 – 2017 |
-| 🏅 Jira Fundamentals | Atlassian University | Jul 2022 |
-| 🏅 Generative AI Tools | Physics Wallah (Microsoft collaboration) | *(add date)* |
-| 🏅 Claude Code in Action | *(add issuer)* | *(add date)* |
-| 🏅 Postman API Fundamentals Student Expert | Postman | *(add date)* |
-
-
-
-## 🏆 Achievements
-
-- 🥇 **Automation Excellence Award** for efficient automation frameworks
-- 🛡️ Recognized for defect identification quality and release stability
-
-## 🧠 Quality Engineering Philosophy
-
-Automation should do more than produce a simple **PASS / FAIL** result. It should help teams understand:
-
-- ❓ What changed?
-- 🧪 What did we test?
-- 🔍 What failed, and why?
-- 🧩 Is it a product, test, data, or environment issue?
-- ⚠️ What is the potential release risk?
-- ✅ Can we confidently release?
-
-**Test Automation → Quality Engineering → Quality Intelligence → Release Confidence**
-
 ## 👀 What QA Means to Me
 
 - 🧑‍🤝‍🧑 Understanding how a product actually behaves for real users
@@ -218,13 +195,27 @@ Automation should do more than produce a simple **PASS / FAIL** result. It shoul
 - 📝 Writing test cases that make sense to the people who read them
 - 🐞 Raising bugs that actually matter
 
-## 🔭 Currently
+## 🤝 Open to Opportunities & Collaboration
 
-- 🧪 Building AI-assisted test design and automation workflows
-- 🌱 Learning more about LLM-based testing approaches
-- 🤝 Open to QA Automation Engineer, SDET, and Test Lead roles
+Interested in connecting about:
 
-## 📊 GitHub Statistics
+- QA Automation Lead and SDET opportunities
+- Staff-level Quality Engineering roles <!-- CONFIRM: your current title is Lead -->
+- Test Automation Architecture
+- Playwright and Selenium automation
+- Java-based API automation using REST Assured <!-- CONFIRM -->
+- AI Agent API Testing and Automation <!-- CONFIRM -->
+- AI-assisted Quality Engineering
+- Claude Code and GitHub Copilot <!-- CONFIRM Copilot -->
+- MCP integrations with Jira, Xray and Confluence <!-- CONFIRM -->
+- AI-powered test management and defect management
+- Intelligent automation and release confidence
+
+Feel free to connect if you would like to discuss automation architecture, enterprise QA workflows, AI testing or practical engineering challenges.
+
+🎯 **Let's build quality together!**
+
+## 📊 GitHub Activity
 
 <div align="center">
 
@@ -240,44 +231,15 @@ Automation should do more than produce a simple **PASS / FAIL** result. It shoul
 
 </div>
 
-## 🤝 Open to Opportunities & Collaboration
-
-Interested in connecting about:
-
-- QA Automation Lead and SDET opportunities
-- Staff-level Quality Engineering roles
-- Test Automation Architecture
-- Playwright and Selenium automation
-- Java-based API automation using REST Assured
-- AI Agent API Testing and Automation
-- AI-assisted Quality Engineering
-- Claude Code and GitHub Copilot
-- MCP integrations with Jira, Xray and Confluence
-- AI-powered test management and defect management
-- Intelligent automation and release confidence
-
-Feel free to connect if you would like to discuss automation architecture, enterprise QA workflows, AI testing or practical engineering challenges.
-
-🎯 **Let's build quality together!**
-
-`#QualityEngineering` `#TestAutomation` `#Playwright` `#TypeScript` `#Java` `#Selenium` `#RestAssured` `#Python` `#SDET` `#AITesting` `#AgenticAI` `#ClaudeCode` `#GitHubCopilot` `#MCP` `#Jira` `#Xray` `#Confluence` `#APIAutomation` `#ReleaseConfidence`
-
-## 💬 Ask Me About
-
-Selenium WebDriver · Playwright · Robot Framework · Pytest · Pabot · Python · Postman · API Testing · MySQL · Jenkins · Regression Testing · Business-Logic Testing · AI-Assisted QA · Claude Code · Jira
-
-## 📫 Let's Connect
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-8B5CF6?style=flat-square&logo=vercel&logoColor=white)](https://shubhamportfolio-chi.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shubham-anand-6a3358b9/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shubhhustler290-web)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:shubham.anand.qa@gmail.com)
-
 ---
 
 <div align="center">
 
 *"Quality is not an act, it is a habit."*
+
+<br/>
+
+`#QualityEngineering` `#TestAutomation` `#SDET` `#Selenium` `#Playwright` `#RobotFramework` `#Python` `#AITesting` `#GenerativeAI` `#ClaudeCode` `#DomainKnowledge` `#CriticalThinking`
 
 <br/>
 
