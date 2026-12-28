@@ -4,7 +4,7 @@
 
 # Shubham Anand
 
-**Lead Software QA Engineer · SDET · Test Automation · AI-Assisted Quality**
+**SDET · Test Automation · AI-Assisted Quality**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)](https://shubhamportfolio-chi.vercel.app)
 [![Resume](https://img.shields.io/badge/Resume-Download-22D3EE?style=for-the-badge)](https://shubhamportfolio-chi.vercel.app/resume.pdf)
