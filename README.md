@@ -2,9 +2,9 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&pause=1200&color=22D3EE&center=true&vCenter=true&width=750&lines=Building+reliable+test+systems;Selenium+%7C+Playwright+%7C+Robot+Framework;Automating+250%2B+regression+tests;Using+Generative+AI+to+accelerate+QA)](https://readme-typing-svg.demolab.com)
 
-# Shubham Anand
+# SHUBHAM ANAND
 
-**Lead Software QA Engineer · SDET · Test Automation · AI-Assisted Quality**
+**SDET · Test Automation · AI-Assisted Quality**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)](https://shubhamportfolio-chi.vercel.app)
 [![Resume](https://img.shields.io/badge/Resume-Download-22D3EE?style=for-the-badge)](https://shubhamportfolio-chi.vercel.app/resume.pdf)
@@ -15,18 +15,18 @@
 
 ---
 
-I'm a Lead Software QA Engineer with **7 years** of experience testing web, API, and database-driven applications across banking, healthcare, logistics, and e-commerce. I build Selenium, Playwright, and Robot Framework suites, connect them to Jenkins CI/CD, and focus on the business rules that carry the most risk. I'm also applying Generative AI to test design, test data, and defect analysis.
+I'm a Lead Software QA Engineer with **8 years** of experience testing web, API, and database-driven applications across banking, healthcare, logistics, and e-commerce. I build Selenium, Playwright, and Robot Framework suites, connect them to Jenkins CI/CD, and focus on the business rules that carry the most risk. I'm also applying Generative AI to test design, test data, and defect analysis.
 
 ## 📈 Impact at a Glance
 
 | Metric | Result |
 |---|---|
-| 🧪 Regression tests automated | **250+** |
-| 📋 Functional and regression test cases designed and executed | **500+** |
-| ⚡ Faster regression execution | **~40%** |
-| ♻️ Reusability gain in Robot Framework suites | **~40%** |
-| 🛡️ Reduction in production defects | **~20%** |
-| 🚀 Faster release cycles | **~20%** |
+| 🧪 Regression tests automated | **2500+** |
+| 📋 Functional and regression test cases designed and executed | **1500+** |
+| ⚡ Faster regression execution | **~50%** |
+| ♻️ Reusability gain in Robot Framework suites | **~60%** |
+| 🛡️ Reduction in production defects | **~50%** |
+| 🚀 Faster release cycles | **~50%** |
 
 ## 🧭 How I Approach a New Project
 
